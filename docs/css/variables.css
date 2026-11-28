@@ -1,0 +1,12 @@
+/* Variáveis de cores do projeto */
+:root {
+    --cor-primaria: #2e526d;
+    --cor-titulo: #254e6d;
+    --cor-texto: #28323a;
+    --cor-fundo: #ffffff;
+    --cor-link: #215f90;
+    --cor-borda: #d5dce1;
+    --cor-foco: #efb443;
+    --cor-suave: #ecf3f8;
+    --cor-legenda: #515f69;
+}
