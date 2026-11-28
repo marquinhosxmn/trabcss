@@ -1,40 +1,26 @@
-# Conhecendo o Sistema Solar
+# Conhecendo o Sistema Solar — Trabalho 3 CSS Final
 
-Site educativo desenvolvido para o Trabalho 2 de CSS da disciplina de Front-End, do curso de Análise e Desenvolvimento de Sistemas do IFRS.
+Site educativo sobre o Sistema Solar, desenvolvido em HTML5 e CSS3 para a disciplina de Interface Web.
 
-**Aluno:** Kauã Marques  
-**Tema:** Sistema Solar
+## Estrutura
 
-## Sobre o site
+- `docs/index.html`: página principal com quatro seções
+- `docs/css/modern-normalize.css`: normalização
+- `docs/css/variables.css`: variáveis de cores
+- `docs/css/style.css`: estilos e responsividade
+- `docs/imagens/`: logotipo e diagramas locais
 
-A página apresenta informações sobre a formação do Sistema Solar, a ordem dos planetas e suas principais características. Também possui uma galeria com imagens da Terra, Marte, Júpiter e Saturno.
+## Recursos
 
-## Tecnologias utilizadas
-
-- HTML5
-- CSS3
-- Flexbox
-- Google Fonts (Roboto)
-- modern-normalize.css
-
-## Estrutura do projeto
-
-- `docs/index.html` — página principal
-- `docs/css/` — arquivos de estilos
-- `docs/imagens/` — imagens e ilustrações do site
+Menu de navegação, duas galerias (Flexbox e Grid), formulário demonstrativo com campos de tipos variados e layout responsivo.
 
 ## Links
 
-**Site:** https://marquinhosxmn.github.io/trabcss/  
-**Código-fonte:** https://github.com/marquinhosxmn/trabcss
+- Site: https://marquinhosxmn.github.io/trabcss/
+- Repositório: https://github.com/marquinhosxmn/trabcss
 
 ## Referências
 
-- [NASA — Sistema Solar](https://science.nasa.gov/solar-system/solar-system-facts/)
-- [NASA — Planetas](https://science.nasa.gov/solar-system/planets/)
-- [NASA — O Sol](https://science.nasa.gov/sun/facts/)
-- [NASA — Imagem da Terra](https://science.nasa.gov/photojournal/earth/)
-- [NASA/JPL/USGS — Imagem de Marte](https://science.nasa.gov/photojournal/global-color-views-of-mars/)
-- [NASA/JPL/Space Science Institute — Imagem de Júpiter](https://science.nasa.gov/photojournal/cassini-jupiter-portrait/)
-- [NASA/JPL-Caltech/Space Science Institute — Imagem de Saturno](https://science.nasa.gov/photojournal/so-far-from-home/)
-- [modern-normalize — licença MIT](https://github.com/sindresorhus/modern-normalize)
+Imagens e informações: [NASA Solar System](https://science.nasa.gov/solar-system/), com créditos individuais no rodapé das galerias.
+
+Projeto desenvolvido por Kauã Marques.
